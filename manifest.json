@@ -1,2554 +1,2786 @@
 [
   {
     "originalURL": "https://i.postimg.cc/0292bRdw/new-line-cinema.png",
-    "file": "images/0292bRdw-new-line-cinema.png",
+    "file": "images/Studios/0292bRdw-new-line-cinema.png",
     "bytes": 613354,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "New Line Cinema"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/0NxRGDdW/Lily-Collins.jpg",
-    "file": "images/0NxRGDdW-Lily-Collins.jpg",
+    "file": "images/Actors/0NxRGDdW-Lily-Collins.jpg",
     "bytes": 65774,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Lily Collins"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/0yNF111W/mgm.png",
-    "file": "images/0yNF111W-mgm.png",
+    "file": "images/Studios/0yNF111W-mgm.png",
     "bytes": 1102469,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Metro-Goldwyn-Mayer"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/0yW6GNym/Mystery.png",
-    "file": "images/0yW6GNym-Mystery.png",
+    "file": "images/Genres/0yW6GNym-Mystery.png",
     "bytes": 592089,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Mystery"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/131RtRL3/bafta.png",
-    "file": "images/131RtRL3-bafta.png",
+    "file": "images/Awards/131RtRL3-bafta.png",
     "bytes": 2074643,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "BAFTA Film Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/1tdmsBLt/Monsterverse.jpg",
-    "file": "images/1tdmsBLt-Monsterverse.jpg",
+    "file": "images/Collections/1tdmsBLt-Monsterverse.jpg",
     "bytes": 455997,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Monsterverse"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/1tkPVtMy/Tales-of-the-Heart.png",
-    "file": "images/1tkPVtMy-Tales-of-the-Heart.png",
+    "file": "images/Lists/1tkPVtMy-Tales-of-the-Heart.png",
     "bytes": 912353,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Tales of the Heart"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/1zHxvXvf/Tom-Cruise.jpg",
-    "file": "images/1zHxvXvf-Tom-Cruise.jpg",
+    "file": "images/Actors/1zHxvXvf-Tom-Cruise.jpg",
     "bytes": 46635,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Tom Cruise"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/1zsCHZZk/Terminator2.jpg",
-    "file": "images/1zsCHZZk-Terminator2.jpg",
+    "file": "images/Collections/1zsCHZZk-Terminator2.jpg",
     "bytes": 258939,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Terminator"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/252jXrGL/IMDb-Top-Movies.avif",
-    "file": "images/252jXrGL-IMDb-Top-Movies.avif",
+    "file": "images/Collections/252jXrGL-IMDb-Top-Movies.avif",
     "bytes": 47544,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "IMDb Top Movies"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/25rcwfDk/The-Bourne.jpg",
-    "file": "images/25rcwfDk-The-Bourne.jpg",
+    "file": "images/Collections/25rcwfDk-The-Bourne.jpg",
     "bytes": 264489,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Bourne"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/25rcwfDm/The-Shining.jpg",
-    "file": "images/25rcwfDm-The-Shining.jpg",
+    "file": "images/Collections/25rcwfDm-The-Shining.jpg",
     "bytes": 99367,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Shining"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/26RLyjtL/mubi.png",
-    "file": "images/26RLyjtL-mubi.png",
+    "file": "images/Streaming Services/26RLyjtL-mubi.png",
     "bytes": 585002,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "MUBI"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/2SnNB2vb/Emma-Stone.jpg",
-    "file": "images/2SnNB2vb-Emma-Stone.jpg",
+    "file": "images/Actors/2SnNB2vb-Emma-Stone.jpg",
     "bytes": 59643,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Emma Stone"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/2SnVGsgj/A-Quiet-Place.png",
-    "file": "images/2SnVGsgj-A-Quiet-Place.png",
+    "file": "images/Collections/2SnVGsgj-A-Quiet-Place.png",
     "bytes": 1553823,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "A Quiet Place"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/2jnPKzKL/discovery.png",
-    "file": "images/2jnPKzKL-discovery.png",
+    "file": "images/Streaming Services/2jnPKzKL-discovery.png",
     "bytes": 340478,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Discovery+"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/3R9D8yr8/hbo-max.png",
-    "file": "images/3R9D8yr8-hbo-max.png",
+    "file": "images/Streaming Services/3R9D8yr8-hbo-max.png",
     "bytes": 181945,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "HBO Max"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/3R9D8yrK/netflix.png",
-    "file": "images/3R9D8yrK-netflix.png",
+    "file": "images/Streaming Services/3R9D8yrK-netflix.png",
     "bytes": 38182,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Netflix"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/3w75jmF7/Nicole-Kidman.jpg",
-    "file": "images/3w75jmF7-Nicole-Kidman.jpg",
+    "file": "images/Actors/3w75jmF7-Nicole-Kidman.jpg",
     "bytes": 57734,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Nicole Kidman"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/3w75jmFx/Reese-Witherspoon.jpg",
-    "file": "images/3w75jmFx-Reese-Witherspoon.jpg",
+    "file": "images/Actors/3w75jmFx-Reese-Witherspoon.jpg",
     "bytes": 64914,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Reese Witherspoon"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/3x3Qm2B5/David-Lynch.jpg",
-    "file": "images/3x3Qm2B5-David-Lynch.jpg",
+    "file": "images/Directors/3x3Qm2B5-David-Lynch.jpg",
     "bytes": 59070,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "David Lynch"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/3xJ4DGY5/Comedy.png",
-    "file": "images/3xJ4DGY5-Comedy.png",
+    "file": "images/Genres/3xJ4DGY5-Comedy.png",
     "bytes": 818862,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Comedy"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/4NDTdrKY/Bill-Murray.jpg",
-    "file": "images/4NDTdrKY-Bill-Murray.jpg",
+    "file": "images/Actors/4NDTdrKY-Bill-Murray.jpg",
     "bytes": 70578,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Bill Murray"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/4NDTdrKb/Dwayne-Johnson.jpg",
-    "file": "images/4NDTdrKb-Dwayne-Johnson.jpg",
+    "file": "images/Actors/4NDTdrKb-Dwayne-Johnson.jpg",
     "bytes": 51934,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Dwayne Johnson"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/4NDTdrKm/Ben-Stiller.jpg",
-    "file": "images/4NDTdrKm-Ben-Stiller.jpg",
+    "file": "images/Actors/4NDTdrKm-Ben-Stiller.jpg",
     "bytes": 51983,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Ben Stiller"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/4NV92H9m/Star-Wars.jpg",
-    "file": "images/4NV92H9m-Star-Wars.jpg",
+    "file": "images/Collections/4NV92H9m-Star-Wars.jpg",
     "bytes": 380324,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Star Wars Universe"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/4NZrCrDB/starz.png",
-    "file": "images/4NZrCrDB-starz.png",
+    "file": "images/Streaming Services/4NZrCrDB-starz.png",
     "bytes": 569361,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "STARZ"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/50VrWVkR/Letterboxd-Top-250-Horror.png",
-    "file": "images/50VrWVkR-Letterboxd-Top-250-Horror.png",
+    "file": "images/Lists/50VrWVkR-Letterboxd-Top-250-Horror.png",
     "bytes": 802959,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Letterboxd's Top 250 Horror"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/50fRBCMK/Friday-The-13th2.jpg",
-    "file": "images/50fRBCMK-Friday-The-13th2.jpg",
+    "file": "images/Collections/50fRBCMK-Friday-The-13th2.jpg",
     "bytes": 212469,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Friday the 13th"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/527H5t28/Music.png",
-    "file": "images/527H5t28-Music.png",
+    "file": "images/Genres/527H5t28-Music.png",
     "bytes": 843234,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Musical"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/598W8k2h/Fantasy-Sci-Fi.png",
-    "file": "images/598W8k2h-Fantasy-Sci-Fi.png",
+    "file": "images/Genres/598W8k2h-Fantasy-Sci-Fi.png",
     "bytes": 618160,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Fantasy / Sci-Fi"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/59HvvR9y/Quarantine.jpg",
-    "file": "images/59HvvR9y-Quarantine.jpg",
+    "file": "images/Collections/59HvvR9y-Quarantine.jpg",
     "bytes": 209547,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Quarantine"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/65B5yJLY/warner-bros.png",
-    "file": "images/65B5yJLY-warner-bros.png",
+    "file": "images/Studios/65B5yJLY-warner-bros.png",
     "bytes": 599175,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Warner Bros. Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/65kN3D7R/Channing-Tatum.jpg",
-    "file": "images/65kN3D7R-Channing-Tatum.jpg",
+    "file": "images/Actors/65kN3D7R-Channing-Tatum.jpg",
     "bytes": 46594,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Channing Tatum"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/6pdbnpFf/Fast-And-Furious.jpg",
-    "file": "images/6pdbnpFf-Fast-And-Furious.jpg",
+    "file": "images/Collections/6pdbnpFf-Fast-And-Furious.jpg",
     "bytes": 282972,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Fast & Furious"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/76XTHCPD/shudder.png",
-    "file": "images/76XTHCPD-shudder.png",
+    "file": "images/Streaming Services/76XTHCPD-shudder.png",
     "bytes": 73325,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Shudder"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/7PS00WLD/Men-In-Black.jpg",
-    "file": "images/7PS00WLD-Men-In-Black.jpg",
+    "file": "images/Collections/7PS00WLD-Men-In-Black.jpg",
     "bytes": 80149,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Men In Black"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/7ZSrTm71/Jack-Black.jpg",
-    "file": "images/7ZSrTm71-Jack-Black.jpg",
+    "file": "images/Actors/7ZSrTm71-Jack-Black.jpg",
     "bytes": 93260,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jack Black"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/7ZSrTm7W/Johnny-Depp.jpg",
-    "file": "images/7ZSrTm7W-Johnny-Depp.jpg",
+    "file": "images/Actors/7ZSrTm7W-Johnny-Depp.jpg",
     "bytes": 108155,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Johnny Depp"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/85SYgS0G/Movies-That-Leave-You-Changed.png",
-    "file": "images/85SYgS0G-Movies-That-Leave-You-Changed.png",
+    "file": "images/Lists/85SYgS0G-Movies-That-Leave-You-Changed.png",
     "bytes": 862366,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Movies That Leave You Changed"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/85YpN4xq/Marvel.jpg",
-    "file": "images/85YpN4xq-Marvel.jpg",
+    "file": "images/Collections/85YpN4xq-Marvel.jpg",
     "bytes": 197290,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Marvel Cinematic Universe"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/8CNKHVS7/The-Ring.jpg",
-    "file": "images/8CNKHVS7-The-Ring.jpg",
+    "file": "images/Collections/8CNKHVS7-The-Ring.jpg",
     "bytes": 319721,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Ring"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/8zLgrtWv/Harrison-Ford.jpg",
-    "file": "images/8zLgrtWv-Harrison-Ford.jpg",
+    "file": "images/Actors/8zLgrtWv-Harrison-Ford.jpg",
     "bytes": 74866,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Harrison Ford"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/8zTgMLHT/Guillermo-del-Toro.jpg",
-    "file": "images/8zTgMLHT-Guillermo-del-Toro.jpg",
+    "file": "images/Directors/8zTgMLHT-Guillermo-del-Toro.jpg",
     "bytes": 41796,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Guillermo del Toro"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/8zTgMLHs/Peter-Jackson.jpg",
-    "file": "images/8zTgMLHs-Peter-Jackson.jpg",
+    "file": "images/Directors/8zTgMLHs-Peter-Jackson.jpg",
     "bytes": 78442,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Peter Jackson"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/9FcFr5tb/tristar.png",
-    "file": "images/9FcFr5tb-tristar.png",
+    "file": "images/Studios/9FcFr5tb-tristar.png",
     "bytes": 837213,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "TriStar Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/9MhkHhNg/Certified-Fresh-Releases.png",
-    "file": "images/9MhkHhNg-Certified-Fresh-Releases.png",
+    "file": "images/Lists/9MhkHhNg-Certified-Fresh-Releases.png",
     "bytes": 928520,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Certified Fresh Releases"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/9Xv9BYrm/Saw.png",
-    "file": "images/9Xv9BYrm-Saw.png",
+    "file": "images/Collections/9Xv9BYrm-Saw.png",
     "bytes": 1900684,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Saw"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/B69PZ2Dv/Apple-TV.webp",
-    "file": "images/B69PZ2Dv-Apple-TV.webp",
+    "file": "images/Streaming Services/B69PZ2Dv-Apple-TV.webp",
     "bytes": 13534,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Apple TV"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/BQrG6d8F/Chuck-Norris.jpg",
-    "file": "images/BQrG6d8F-Chuck-Norris.jpg",
+    "file": "images/Actors/BQrG6d8F-Chuck-Norris.jpg",
     "bytes": 75104,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Chuck Norris"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/BnN9gtYQ/Wes-Anderson.jpg",
-    "file": "images/BnN9gtYQ-Wes-Anderson.jpg",
+    "file": "images/Directors/BnN9gtYQ-Wes-Anderson.jpg",
     "bytes": 40213,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Wes Anderson"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/BvgWmbmq/Steve-Carell.jpg",
-    "file": "images/BvgWmbmq-Steve-Carell.jpg",
+    "file": "images/Actors/BvgWmbmq-Steve-Carell.jpg",
     "bytes": 67571,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Steve Carell"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/C1g2pgQF/The-Billion-Dollar-Club.png",
-    "file": "images/C1g2pgQF-The-Billion-Dollar-Club.png",
+    "file": "images/Lists/C1g2pgQF-The-Billion-Dollar-Club.png",
     "bytes": 940325,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "The Billion-Dollar Club"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/C1r1dSfh/Chucky.png",
-    "file": "images/C1r1dSfh-Chucky.png",
+    "file": "images/Collections/C1r1dSfh-Chucky.png",
     "bytes": 603891,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Chucky"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/CLwLzTHR/marvel.png",
-    "file": "images/CLwLzTHR-marvel.png",
+    "file": "images/Studios/CLwLzTHR-marvel.png",
     "bytes": 747067,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Marvel Studios"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/CxM81NyV/airing-soon.png",
-    "file": "images/CxM81NyV-airing-soon.png",
+    "file": "images/Discover/CxM81NyV-airing-soon.png",
     "bytes": 2385860,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Airing Soon"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/CxPZCKxR/History.png",
-    "file": "images/CxPZCKxR-History.png",
+    "file": "images/Genres/CxPZCKxR-History.png",
     "bytes": 760867,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "History"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/CxbpfmD7/Jenna-Ortega.jpg",
-    "file": "images/CxbpfmD7-Jenna-Ortega.jpg",
+    "file": "images/Actors/CxbpfmD7-Jenna-Ortega.jpg",
     "bytes": 50335,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jenna Ortega"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/Cxwpkb42/Brian-De-Palma.jpg",
-    "file": "images/Cxwpkb42-Brian-De-Palma.jpg",
+    "file": "images/Directors/Cxwpkb42-Brian-De-Palma.jpg",
     "bytes": 57885,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Brian De Palma"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/D0Zvt6mz/001-Movies-You-Must-see-before-you-die-landscape.png",
-    "file": "images/D0Zvt6mz-001-Movies-You-Must-see-before-you-die-landscape.png",
+    "file": "images/Lists/D0Zvt6mz-001-Movies-You-Must-see-before-you-die-landscape.png",
     "bytes": 902399,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "1001 Movies You Must See"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/DZTN3TYY/Echoes-of-Reality.png",
-    "file": "images/DZTN3TYY-Echoes-of-Reality.png",
+    "file": "images/Lists/DZTN3TYY-Echoes-of-Reality.png",
     "bytes": 903092,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Echoes of Reality"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/DyXZyVv1/Final-Destination.png",
-    "file": "images/DyXZyVv1-Final-Destination.png",
+    "file": "images/Collections/DyXZyVv1-Final-Destination.png",
     "bytes": 2084988,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Final Destination"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/FHsdJSNv/Crime.png",
-    "file": "images/FHsdJSNv-Crime.png",
+    "file": "images/Genres/FHsdJSNv-Crime.png",
     "bytes": 1174772,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Crime"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/FsMQR2fz/Benedict-Cumberbatch.jpg",
-    "file": "images/FsMQR2fz-Benedict-Cumberbatch.jpg",
+    "file": "images/Actors/FsMQR2fz-Benedict-Cumberbatch.jpg",
     "bytes": 52974,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Benedict Cumberbatch"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/G2CfnC5w/Movie-That-Make-You-Say-WTF.png",
-    "file": "images/G2CfnC5w-Movie-That-Make-You-Say-WTF.png",
+    "file": "images/Lists/G2CfnC5w-Movie-That-Make-You-Say-WTF.png",
     "bytes": 910059,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Pure WTF"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/GmRsW3Fy/The-Conjuring-Universe.png",
-    "file": "images/GmRsW3Fy-The-Conjuring-Universe.png",
+    "file": "images/Collections/GmRsW3Fy-The-Conjuring-Universe.png",
     "bytes": 1077864,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Conjuring Universe"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/GmbnGvQH/Ridley-Scott.jpg",
-    "file": "images/GmbnGvQH-Ridley-Scott.jpg",
+    "file": "images/Directors/GmbnGvQH-Ridley-Scott.jpg",
     "bytes": 51332,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Ridley Scott"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/Gmh8sDd2/Drama.png",
-    "file": "images/Gmh8sDd2-Drama.png",
+    "file": "images/Genres/Gmh8sDd2-Drama.png",
     "bytes": 696055,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Drama"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/HkPmWZrN/Chat-GPT-Image-Feb-5-2026-at-05-30-15-PM.png",
-    "file": "images/HkPmWZrN-Chat-GPT-Image-Feb-5-2026-at-05-30-15-PM.png",
+    "file": "images/Discover/HkPmWZrN-Chat-GPT-Image-Feb-5-2026-at-05-30-15-PM.png",
     "bytes": 1440438,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Trending Anime"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/HkT1XbtR/Alfred-Hitchcock.jpg",
-    "file": "images/HkT1XbtR-Alfred-Hitchcock.jpg",
+    "file": "images/Directors/HkT1XbtR-Alfred-Hitchcock.jpg",
     "bytes": 37908,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Alfred Hitchcock"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/J7Nzr4J3/lucasfilm.png",
-    "file": "images/J7Nzr4J3-lucasfilm.png",
+    "file": "images/Studios/J7Nzr4J3-lucasfilm.png",
     "bytes": 693491,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Lucasfilm"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/J7XDCKYH/90s.png",
-    "file": "images/J7XDCKYH-90s.png",
+    "file": "images/Decades/J7XDCKYH-90s.png",
     "bytes": 2274949,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "90s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/Jz6y3hzv/Romance.png",
-    "file": "images/Jz6y3hzv-Romance.png",
+    "file": "images/Genres/Jz6y3hzv-Romance.png",
     "bytes": 778306,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Romance"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/JzRCZjqn/Paul-Thomas-Anderson.jpg",
-    "file": "images/JzRCZjqn-Paul-Thomas-Anderson.jpg",
+    "file": "images/Directors/JzRCZjqn-Paul-Thomas-Anderson.jpg",
     "bytes": 44112,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Paul Thomas Anderson"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/JzkSVMTy/prime-video.png",
-    "file": "images/JzkSVMTy-prime-video.png",
+    "file": "images/Streaming Services/JzkSVMTy-prime-video.png",
     "bytes": 677450,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Prime Video"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/K8cTzNXj/upcoming.png",
-    "file": "images/K8cTzNXj-upcoming.png",
+    "file": "images/Discover/K8cTzNXj-upcoming.png",
     "bytes": 2392979,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Upcoming"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/K8thgJBX/Katherine-Heigl.jpg",
-    "file": "images/K8thgJBX-Katherine-Heigl.jpg",
+    "file": "images/Actors/K8thgJBX-Katherine-Heigl.jpg",
     "bytes": 60215,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Katherine Heigl"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/KYFS7BrH/Matt-Damon.jpg",
-    "file": "images/KYFS7BrH-Matt-Damon.jpg",
+    "file": "images/Actors/KYFS7BrH-Matt-Damon.jpg",
     "bytes": 38825,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Matt Damon"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/KYJcsxfm/Harry-Potter.jpg",
-    "file": "images/KYJcsxfm-Harry-Potter.jpg",
+    "file": "images/Collections/KYJcsxfm-Harry-Potter.jpg",
     "bytes": 259796,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Harry Potter"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/KctdHZHg/amc.png",
-    "file": "images/KctdHZHg-amc.png",
+    "file": "images/Streaming Services/KctdHZHg-amc.png",
     "bytes": 178231,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "AMC+"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/KvTrvTfN/criterion-channel.png",
-    "file": "images/KvTrvTfN-criterion-channel.png",
+    "file": "images/Streaming Services/KvTrvTfN-criterion-channel.png",
     "bytes": 1343956,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "The Criterion Channel"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/L5jnk6gT/20s.png",
-    "file": "images/L5jnk6gT-20s.png",
+    "file": "images/Decades/L5jnk6gT-20s.png",
     "bytes": 2436267,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "20s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/L8mFLjVG/Christopher-Nolan.jpg",
-    "file": "images/L8mFLjVG-Christopher-Nolan.jpg",
+    "file": "images/Directors/L8mFLjVG-Christopher-Nolan.jpg",
     "bytes": 48719,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Christopher Nolan"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/LXKg4jfY/Prime-Video.jpg",
-    "file": "images/LXKg4jfY-Prime-Video.jpg",
+    "file": "images/Streaming Services/LXKg4jfY-Prime-Video.jpg",
     "bytes": 82384,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Prime Video"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/MKC8Thc0/Daniel-Craig.jpg",
-    "file": "images/MKC8Thc0-Daniel-Craig.jpg",
+    "file": "images/Actors/MKC8Thc0-Daniel-Craig.jpg",
     "bytes": 61320,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Daniel Craig"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/MTSLJSFk/Mindgame-Movies.png",
-    "file": "images/MTSLJSFk-Mindgame-Movies.png",
+    "file": "images/Lists/MTSLJSFk-Mindgame-Movies.png",
     "bytes": 861853,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Mindgame Movies"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/MTSLJSFp/When-You-Need-to-Feel-Something.png",
-    "file": "images/MTSLJSFp-When-You-Need-to-Feel-Something.png",
+    "file": "images/Lists/MTSLJSFp-When-You-Need-to-Feel-Something.png",
     "bytes": 963368,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "When You Need to Feel Something"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/MpwjCZ7s/The-Purge.png",
-    "file": "images/MpwjCZ7s-The-Purge.png",
+    "file": "images/Collections/MpwjCZ7s-The-Purge.png",
     "bytes": 1617984,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Purge"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/MpzJV1D8/Greta-Gerwig.jpg",
-    "file": "images/MpzJV1D8-Greta-Gerwig.jpg",
+    "file": "images/Directors/MpzJV1D8-Greta-Gerwig.jpg",
     "bytes": 64133,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Greta Gerwig"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/N0Yq8mks/Nicolas-Cage.jpg",
-    "file": "images/N0Yq8mks-Nicolas-Cage.jpg",
+    "file": "images/Actors/N0Yq8mks-Nicolas-Cage.jpg",
     "bytes": 37265,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Nicolas Cage"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/NGWXxkLW/Rocky.jpg",
-    "file": "images/NGWXxkLW-Rocky.jpg",
+    "file": "images/Collections/NGWXxkLW-Rocky.jpg",
     "bytes": 260265,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Rocky"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/NMcnvczG/The-World-of-Attenborough.png",
-    "file": "images/NMcnvczG-The-World-of-Attenborough.png",
+    "file": "images/Lists/NMcnvczG-The-World-of-Attenborough.png",
     "bytes": 881223,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "The World of Attenborough"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/Nfx2MDqG/Bollywood.png",
-    "file": "images/Nfx2MDqG-Bollywood.png",
+    "file": "images/Genres/Nfx2MDqG-Bollywood.png",
     "bytes": 1078018,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Bollywood"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/NjRvrpTm/Florence-Pugh.jpg",
-    "file": "images/NjRvrpTm-Florence-Pugh.jpg",
+    "file": "images/Actors/NjRvrpTm-Florence-Pugh.jpg",
     "bytes": 58162,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Florence Pugh"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/Pq4Nsmtg/Avatar-the-Last-Airbender.png",
-    "file": "images/Pq4Nsmtg-Avatar-the-Last-Airbender.png",
+    "file": "images/Collections/Pq4Nsmtg-Avatar-the-Last-Airbender.png",
     "bytes": 1599888,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Last Airbender"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/PqT34kjs/Now-You-See-Me.jpg",
-    "file": "images/PqT34kjs-Now-You-See-Me.jpg",
+    "file": "images/Collections/PqT34kjs-Now-You-See-Me.jpg",
     "bytes": 300934,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Now You See Me"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/PqhsbYQt/Owen-Wilson.jpg",
-    "file": "images/PqhsbYQt-Owen-Wilson.jpg",
+    "file": "images/Actors/PqhsbYQt-Owen-Wilson.jpg",
     "bytes": 76995,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Owen Wilson"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/Prc0RPMp/crunchyroll.png",
-    "file": "images/Prc0RPMp-crunchyroll.png",
+    "file": "images/Streaming Services/Prc0RPMp-crunchyroll.png",
     "bytes": 77518,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Crunchyroll"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/PrdrPszb/touchstone.png",
-    "file": "images/PrdrPszb-touchstone.png",
+    "file": "images/Studios/PrdrPszb-touchstone.png",
     "bytes": 629984,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Touchstone Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/QNQd8x5t/20th-century.png",
-    "file": "images/QNQd8x5t-20th-century.png",
+    "file": "images/Studios/QNQd8x5t-20th-century.png",
     "bytes": 1295940,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "20th Century Studios"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/QdSGbV4j/Steven-Spielberg.jpg",
-    "file": "images/QdSGbV4j-Steven-Spielberg.jpg",
+    "file": "images/Directors/QdSGbV4j-Steven-Spielberg.jpg",
     "bytes": 54726,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Steven Spielberg"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/QxgFvJJf/TLOTR2-2.jpg",
-    "file": "images/QxgFvJJf-TLOTR2-2.jpg",
+    "file": "images/Collections/QxgFvJJf-TLOTR2-2.jpg",
     "bytes": 177347,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Lord of the Rings"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/RCTWRm38/Chat-GPT-Image-Feb-5-2026-at-05-17-11-PM.png",
-    "file": "images/RCTWRm38-Chat-GPT-Image-Feb-5-2026-at-05-17-11-PM.png",
+    "file": "images/Discover/RCTWRm38-Chat-GPT-Image-Feb-5-2026-at-05-17-11-PM.png",
     "bytes": 1508202,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Latest Anime"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/RFhSkyps/It.png",
-    "file": "images/RFhSkyps-It.png",
+    "file": "images/Collections/RFhSkyps-It.png",
     "bytes": 982230,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "It"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/RZG5Rqs4/Spike-Lee.jpg",
-    "file": "images/RZG5Rqs4-Spike-Lee.jpg",
+    "file": "images/Directors/RZG5Rqs4-Spike-Lee.jpg",
     "bytes": 75902,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Spike Lee"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/RZX6s8cF/curiosity.png",
-    "file": "images/RZX6s8cF-curiosity.png",
+    "file": "images/Streaming Services/RZX6s8cF-curiosity.png",
     "bytes": 719813,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Curiosity Stream"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/RhwN1VJK/00s.png",
-    "file": "images/RhwN1VJK-00s.png",
+    "file": "images/Decades/RhwN1VJK-00s.png",
     "bytes": 1230449,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "00s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/SNmNJF7W/pixar.png",
-    "file": "images/SNmNJF7W-pixar.png",
+    "file": "images/Studios/SNmNJF7W-pixar.png",
     "bytes": 651451,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Pixar Animation Studios"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/SxcbzD8P/Jonah-Hill.jpg",
-    "file": "images/SxcbzD8P-Jonah-Hill.jpg",
+    "file": "images/Actors/SxcbzD8P-Jonah-Hill.jpg",
     "bytes": 47639,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jonah Hill"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/SxcbzDCb/Leonardo-Di-Caprio.jpg",
-    "file": "images/SxcbzDCb-Leonardo-Di-Caprio.jpg",
+    "file": "images/Actors/SxcbzDCb-Leonardo-Di-Caprio.jpg",
     "bytes": 40009,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Leonardo DiCaprio"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/T3Tvgn9v/Francis-Ford-Coppola.jpg",
-    "file": "images/T3Tvgn9v-Francis-Ford-Coppola.jpg",
+    "file": "images/Directors/T3Tvgn9v-Francis-Ford-Coppola.jpg",
     "bytes": 66829,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Francis Ford Coppola"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/TP98t1tY/Sydney-Sweeney.jpg",
-    "file": "images/TP98t1tY-Sydney-Sweeney.jpg",
+    "file": "images/Actors/TP98t1tY-Sydney-Sweeney.jpg",
     "bytes": 57792,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Sydney Sweeney"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/TPf79X6P/Halloween2.jpg",
-    "file": "images/TPf79X6P-Halloween2.jpg",
+    "file": "images/Collections/TPf79X6P-Halloween2.jpg",
     "bytes": 172202,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Halloween"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/TYJmfssR/latest-shows.png",
-    "file": "images/TYJmfssR-latest-shows.png",
+    "file": "images/Discover/TYJmfssR-latest-shows.png",
     "bytes": 1534413,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Latest Shows"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/TYTYpMq9/universal.png",
-    "file": "images/TYTYpMq9-universal.png",
+    "file": "images/Studios/TYTYpMq9-universal.png",
     "bytes": 687516,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Universal Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/VLxc63SS/Brad-Pitt.jpg",
-    "file": "images/VLxc63SS-Brad-Pitt.jpg",
+    "file": "images/Actors/VLxc63SS-Brad-Pitt.jpg",
     "bytes": 51764,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Brad Pitt"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/VLxc63Sj/Clint-Eastwood.jpg",
-    "file": "images/VLxc63Sj-Clint-Eastwood.jpg",
+    "file": "images/Actors/VLxc63Sj-Clint-Eastwood.jpg",
     "bytes": 57887,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Clint Eastwood"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/VLxc63Sk/Adam-Sandler.jpg",
-    "file": "images/VLxc63Sk-Adam-Sandler.jpg",
+    "file": "images/Actors/VLxc63Sk-Adam-Sandler.jpg",
     "bytes": 62396,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Adam Sandler"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/VLzLdQBX/paramount.png",
-    "file": "images/VLzLdQBX-paramount.png",
+    "file": "images/Studios/VLzLdQBX-paramount.png",
     "bytes": 661733,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Paramount Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/VNg7ZHft/The-Naked-Gun.jpg",
-    "file": "images/VNg7ZHft-The-Naked-Gun.jpg",
+    "file": "images/Collections/VNg7ZHft-The-Naked-Gun.jpg",
     "bytes": 146585,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Naked Gun"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/VvXd9L0j/70s.png",
-    "file": "images/VvXd9L0j-70s.png",
+    "file": "images/Decades/VvXd9L0j-70s.png",
     "bytes": 1399243,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "70s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/WpG1Nbr1/a24.png",
-    "file": "images/WpG1Nbr1-a24.png",
+    "file": "images/Studios/WpG1Nbr1-a24.png",
     "bytes": 748498,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "A24"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/WpG1Nbrg/dreamworks.png",
-    "file": "images/WpG1Nbrg-dreamworks.png",
+    "file": "images/Studios/WpG1Nbrg-dreamworks.png",
     "bytes": 1048157,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "DreamWorks Animation"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/X7gBJLM1/Action.png",
-    "file": "images/X7gBJLM1-Action.png",
+    "file": "images/Genres/X7gBJLM1-Action.png",
     "bytes": 851093,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Action"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/XYw1dYT0/Jurassic-World.jpg",
-    "file": "images/XYw1dYT0-Jurassic-World.jpg",
+    "file": "images/Collections/XYw1dYT0-Jurassic-World.jpg",
     "bytes": 323303,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Jurassic World"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/XqJ1h6qF/Pirates-Of-The-Carribean.jpg",
-    "file": "images/XqJ1h6qF-Pirates-Of-The-Carribean.jpg",
+    "file": "images/Collections/XqJ1h6qF-Pirates-Of-The-Carribean.jpg",
     "bytes": 190994,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Pirates of the Caribbean"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/Y90r5ZDf/IMDb-Top-Shows.jpg",
-    "file": "images/Y90r5ZDf-IMDb-Top-Shows.jpg",
+    "file": "images/Collections/Y90r5ZDf-IMDb-Top-Shows.jpg",
     "bytes": 198453,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "IMDb Top Shows"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/Y9C0ph0X/Bad-Boys.png",
-    "file": "images/Y9C0ph0X-Bad-Boys.png",
+    "file": "images/Collections/Y9C0ph0X-Bad-Boys.png",
     "bytes": 1833966,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Bad Boys"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/YCtBYQ3p/James-Cameron.jpg",
-    "file": "images/YCtBYQ3p-James-Cameron.jpg",
+    "file": "images/Directors/YCtBYQ3p-James-Cameron.jpg",
     "bytes": 58821,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "James Cameron"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/YS3cd0dQ/Zendaya.jpg",
-    "file": "images/YS3cd0dQ-Zendaya.jpg",
+    "file": "images/Actors/YS3cd0dQ-Zendaya.jpg",
     "bytes": 85767,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Zendaya"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/YScFtwxV/best-picture.png",
-    "file": "images/YScFtwxV-best-picture.png",
+    "file": "images/Awards/YScFtwxV-best-picture.png",
     "bytes": 1595277,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Academy Awards: Best Picture"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/YqYWDLW9/Star-Trek.jpg",
-    "file": "images/YqYWDLW9-Star-Trek.jpg",
+    "file": "images/Collections/YqYWDLW9-Star-Trek.jpg",
     "bytes": 345974,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Star Trek"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/Z56zyV3x/Jackie-Chan.jpg",
-    "file": "images/Z56zyV3x-Jackie-Chan.jpg",
+    "file": "images/Actors/Z56zyV3x-Jackie-Chan.jpg",
     "bytes": 70758,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jackie Chan"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/Z5Jzp6Lg/David-Fincher.jpg",
-    "file": "images/Z5Jzp6Lg-David-Fincher.jpg",
+    "file": "images/Directors/Z5Jzp6Lg-David-Fincher.jpg",
     "bytes": 71870,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "David Fincher"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/Z5Jzp6c9/Stanley-Kubrick.jpg",
-    "file": "images/Z5Jzp6c9-Stanley-Kubrick.jpg",
+    "file": "images/Directors/Z5Jzp6c9-Stanley-Kubrick.jpg",
     "bytes": 61788,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Stanley Kubrick"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/ZKGhR19K/Angelina-Jolie.jpg",
-    "file": "images/ZKGhR19K-Angelina-Jolie.jpg",
+    "file": "images/Actors/ZKGhR19K-Angelina-Jolie.jpg",
     "bytes": 22023,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Angelina Jolie"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/ZKGhR19R/Arnold-Schwarzenegger.jpg",
-    "file": "images/ZKGhR19R-Arnold-Schwarzenegger.jpg",
+    "file": "images/Actors/ZKGhR19R-Arnold-Schwarzenegger.jpg",
     "bytes": 64707,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Arnold Schwarzenegger"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/ZKJKCtFB/miramax.png",
-    "file": "images/ZKJKCtFB-miramax.png",
+    "file": "images/Studios/ZKJKCtFB-miramax.png",
     "bytes": 545457,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Miramax"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/ZRtvY63Z/Netflix.jpg",
-    "file": "images/ZRtvY63Z-Netflix.jpg",
+    "file": "images/Streaming Services/ZRtvY63Z-Netflix.jpg",
     "bytes": 27606,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Netflix"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/ZqZtPpxS/Millie-Bobby-Brown.jpg",
-    "file": "images/ZqZtPpxS-Millie-Bobby-Brown.jpg",
+    "file": "images/Actors/ZqZtPpxS-Millie-Bobby-Brown.jpg",
     "bytes": 37070,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Millie Bobby Brown"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/bNM4BsR1/hulu.png",
-    "file": "images/bNM4BsR1-hulu.png",
+    "file": "images/Streaming Services/bNM4BsR1-hulu.png",
     "bytes": 133622,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Hulu"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/bNRSJgcw/Christmas.png",
-    "file": "images/bNRSJgcw-Christmas.png",
+    "file": "images/Genres/bNRSJgcw-Christmas.png",
     "bytes": 643784,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Christmas"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/bYxwyNbb/illumination.png",
-    "file": "images/bYxwyNbb-illumination.png",
+    "file": "images/Studios/bYxwyNbb-illumination.png",
     "bytes": 620614,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Illumination"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/br1s0NSR/10s.png",
-    "file": "images/br1s0NSR-10s.png",
+    "file": "images/Decades/br1s0NSR-10s.png",
     "bytes": 2356066,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "10s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/brKwHgTS/Dexter.jpg",
-    "file": "images/brKwHgTS-Dexter.jpg",
+    "file": "images/Collections/brKwHgTS-Dexter.jpg",
     "bytes": 328480,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Dexter"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/bv8c0k9D/Sandra-Bullock.jpg",
-    "file": "images/bv8c0k9D-Sandra-Bullock.jpg",
+    "file": "images/Actors/bv8c0k9D-Sandra-Bullock.jpg",
     "bytes": 61447,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Sandra Bullock"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/bvTXmrmy/Seth-Rogen.jpg",
-    "file": "images/bvTXmrmy-Seth-Rogen.jpg",
+    "file": "images/Actors/bvTXmrmy-Seth-Rogen.jpg",
     "bytes": 68449,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Seth Rogen"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/c1RLx4Yf/lionsgate.png",
-    "file": "images/c1RLx4Yf-lionsgate.png",
+    "file": "images/Studios/c1RLx4Yf-lionsgate.png",
     "bytes": 1353848,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Lionsgate"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/cCVLMhm7/Dune.jpg",
-    "file": "images/cCVLMhm7-Dune.jpg",
+    "file": "images/Collections/cCVLMhm7-Dune.jpg",
     "bytes": 142485,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Dune"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/cJq3dNc2/cannes.png",
-    "file": "images/cJq3dNc2-cannes.png",
+    "file": "images/Awards/cJq3dNc2-cannes.png",
     "bytes": 1291911,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Cannes Film Festival Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/d1YfcYSz/Metacritics-Must-See.png",
-    "file": "images/d1YfcYSz-Metacritics-Must-See.png",
+    "file": "images/Lists/d1YfcYSz-Metacritics-Must-See.png",
     "bytes": 916347,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Metacritic's Must See"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/dQ2Vstd3/columbia.png",
-    "file": "images/dQ2Vstd3-columbia.png",
+    "file": "images/Studios/dQ2Vstd3-columbia.png",
     "bytes": 1345352,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Columbia Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/dVGcT4dT/George-Clooney.jpg",
-    "file": "images/dVGcT4dT-George-Clooney.jpg",
+    "file": "images/Actors/dVGcT4dT-George-Clooney.jpg",
     "bytes": 60410,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "George Clooney"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/dVtkTCw0/Documentary.png",
-    "file": "images/dVtkTCw0-Documentary.png",
+    "file": "images/Genres/dVtkTCw0-Documentary.png",
     "bytes": 1038555,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Documentary"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/fR237bRP/Reality-TV.png",
-    "file": "images/fR237bRP-Reality-TV.png",
+    "file": "images/Genres/fR237bRP-Reality-TV.png",
     "bytes": 1090101,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Reality TV"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/fR91nDHV/peacock.png",
-    "file": "images/fR91nDHV-peacock.png",
+    "file": "images/Streaming Services/fR91nDHV-peacock.png",
     "bytes": 916176,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Peacock"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/fRs0GWcv/The-Exorcist.png",
-    "file": "images/fRs0GWcv-The-Exorcist.png",
+    "file": "images/Collections/fRs0GWcv-The-Exorcist.png",
     "bytes": 1592620,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Exorcist"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/fTZ646GC/netflix-kids.png",
-    "file": "images/fTZ646GC-netflix-kids.png",
+    "file": "images/Streaming Services/fTZ646GC-netflix-kids.png",
     "bytes": 1639993,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Netflix Kids"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/fb4dMhv2/academy-awards.png",
-    "file": "images/fb4dMhv2-academy-awards.png",
+    "file": "images/Awards/fb4dMhv2-academy-awards.png",
     "bytes": 1549613,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Academy Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/fbZn7mjG/Michael-Bully-Herbig.jpg",
-    "file": "images/fbZn7mjG-Michael-Bully-Herbig.jpg",
+    "file": "images/Actors/fbZn7mjG-Michael-Bully-Herbig.jpg",
     "bytes": 41912,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Michael „Bully“ Herbig"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/g0dFy8q7/Matthew-Mc-Conaughey.jpg",
-    "file": "images/g0dFy8q7-Matthew-Mc-Conaughey.jpg",
+    "file": "images/Actors/g0dFy8q7-Matthew-Mc-Conaughey.jpg",
     "bytes": 57468,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Matthew McConaughey"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/g0mSDPWW/AYAOFTH.jpg",
-    "file": "images/g0mSDPWW-AYAOFTH.jpg",
+    "file": "images/Collections/g0mSDPWW-AYAOFTH.jpg",
     "bytes": 241664,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Are You Afraid of the Dark?"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/gJ46zwcm/paramount.png",
-    "file": "images/gJ46zwcm-paramount.png",
+    "file": "images/Streaming Services/gJ46zwcm-paramount.png",
     "bytes": 243172,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Paramount+"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/gkHRm77c/trending-movies.png",
-    "file": "images/gkHRm77c-trending-movies.png",
+    "file": "images/Discover/gkHRm77c-trending-movies.png",
     "bytes": 1707462,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Trending Movies"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/h4Jxx54Y/Resident-Evil.png",
-    "file": "images/h4Jxx54Y-Resident-Evil.png",
+    "file": "images/Collections/h4Jxx54Y-Resident-Evil.png",
     "bytes": 2107832,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Resident Evil"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/hGFmKq0N/berlinale.png",
-    "file": "images/hGFmKq0N-berlinale.png",
+    "file": "images/Awards/hGFmKq0N-berlinale.png",
     "bytes": 1250440,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Berlin International Film Festival Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/hGgW8T1n/Morgan-Freeman.jpg",
-    "file": "images/hGgW8T1n-Morgan-Freeman.jpg",
+    "file": "images/Actors/hGgW8T1n-Morgan-Freeman.jpg",
     "bytes": 65106,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Morgan Freeman"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/htyJ8GtN/Stand-Up-Comedy.png",
-    "file": "images/htyJ8GtN-Stand-Up-Comedy.png",
+    "file": "images/Genres/htyJ8GtN-Stand-Up-Comedy.png",
     "bytes": 587933,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Stand-Up Comedy"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/htyJ8Gtm/Horror.png",
-    "file": "images/htyJ8Gtm-Horror.png",
+    "file": "images/Genres/htyJ8Gtm-Horror.png",
     "bytes": 945241,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Horror"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/hvM0XJ1q/Jake-Gyllenhaal.jpg",
-    "file": "images/hvM0XJ1q-Jake-Gyllenhaal.jpg",
+    "file": "images/Actors/hvM0XJ1q-Jake-Gyllenhaal.jpg",
     "bytes": 55153,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jake Gyllenhaal"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/j51xtcGr/Karate-Kid.png",
-    "file": "images/j51xtcGr-Karate-Kid.png",
+    "file": "images/Collections/j51xtcGr-Karate-Kid.png",
     "bytes": 2416886,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Karate Kid"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/j5vJxWqT/apple-tv.png",
-    "file": "images/j5vJxWqT-apple-tv.png",
+    "file": "images/Streaming Services/j5vJxWqT-apple-tv.png",
     "bytes": 85966,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Apple TV"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/jSRYPyXx/John-Carpenter.jpg",
-    "file": "images/jSRYPyXx-John-Carpenter.jpg",
+    "file": "images/Directors/jSRYPyXx-John-Carpenter.jpg",
     "bytes": 64072,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "John Carpenter"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/jSTJpqHg/Transformers.jpg",
-    "file": "images/jSTJpqHg-Transformers.jpg",
+    "file": "images/Collections/jSTJpqHg-Transformers.jpg",
     "bytes": 298168,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Transformers"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/jSz3PSGs/John-Wick.jpg",
-    "file": "images/jSz3PSGs-John-Wick.jpg",
+    "file": "images/Collections/jSz3PSGs-John-Wick.jpg",
     "bytes": 328750,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "John Wick"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/jdpDzx3L/Alien.png",
-    "file": "images/jdpDzx3L-Alien.png",
+    "file": "images/Collections/jdpDzx3L-Alien.png",
     "bytes": 788159,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Alien"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/jjK06PQ9/Melissa-Mc-Carthy.jpg",
-    "file": "images/jjK06PQ9-Melissa-Mc-Carthy.jpg",
+    "file": "images/Actors/jjK06PQ9-Melissa-Mc-Carthy.jpg",
     "bytes": 36828,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Melissa McCarthy"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/jjXVM2MS/Sylvester-Stallone.jpg",
-    "file": "images/jjXVM2MS-Sylvester-Stallone.jpg",
+    "file": "images/Actors/jjXVM2MS-Sylvester-Stallone.jpg",
     "bytes": 48531,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Sylvester Stallone"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/jjz75k8Z/emmys.png",
-    "file": "images/jjz75k8Z-emmys.png",
+    "file": "images/Awards/jjz75k8Z-emmys.png",
     "bytes": 1709117,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Primetime Emmy Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/k593NKv3/Mila-Kunis.jpg",
-    "file": "images/k593NKv3-Mila-Kunis.jpg",
+    "file": "images/Actors/k593NKv3-Mila-Kunis.jpg",
     "bytes": 44992,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Mila Kunis"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/k5xb4hjY/golden-globes.png",
-    "file": "images/k5xb4hjY-golden-globes.png",
+    "file": "images/Awards/k5xb4hjY-golden-globes.png",
     "bytes": 1506126,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Golden Globe Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/kMWkpnpx/magellantv.png",
-    "file": "images/kMWkpnpx-magellantv.png",
+    "file": "images/Streaming Services/kMWkpnpx-magellantv.png",
     "bytes": 1327076,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "MagellanTV"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/kXHvJtYG/Disney-Live-Action.png",
-    "file": "images/kXHvJtYG-Disney-Live-Action.png",
+    "file": "images/Lists/kXHvJtYG-Disney-Live-Action.png",
     "bytes": 918940,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Disney+ Live Action Movies"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/kXyR4srj/Adventure.png",
-    "file": "images/kXyR4srj-Adventure.png",
+    "file": "images/Genres/kXyR4srj-Adventure.png",
     "bytes": 729878,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Adventure"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/kg7PKWcX/Martin-Scorsese.jpg",
-    "file": "images/kg7PKWcX-Martin-Scorsese.jpg",
+    "file": "images/Directors/kg7PKWcX-Martin-Scorsese.jpg",
     "bytes": 56351,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Martin Scorsese"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/mg7WF8Mv/Julia-Roberts.jpg",
-    "file": "images/mg7WF8Mv-Julia-Roberts.jpg",
+    "file": "images/Actors/mg7WF8Mv-Julia-Roberts.jpg",
     "bytes": 59400,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Julia Roberts"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/mgTWC7wk/Quentin-Tarantino.jpg",
-    "file": "images/mgTWC7wk-Quentin-Tarantino.jpg",
+    "file": "images/Directors/mgTWC7wk-Quentin-Tarantino.jpg",
     "bytes": 38431,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Quentin Tarantino"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/nhVmzk8c/trending-shows.png",
-    "file": "images/nhVmzk8c-trending-shows.png",
+    "file": "images/Discover/nhVmzk8c-trending-shows.png",
     "bytes": 1723956,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Trending Shows"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/pTknW9VP/disney.png",
-    "file": "images/pTknW9VP-disney.png",
+    "file": "images/Streaming Services/pTknW9VP-disney.png",
     "bytes": 1096131,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "Disney+"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/pTrWw4c0/James-Bond.jpg",
-    "file": "images/pTrWw4c0-James-Bond.jpg",
+    "file": "images/Collections/pTrWw4c0-James-Bond.jpg",
     "bytes": 130736,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "James Bond"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/pX736pBm/britbox.png",
-    "file": "images/pX736pBm-britbox.png",
+    "file": "images/Streaming Services/pX736pBm-britbox.png",
     "bytes": 94422,
     "usedBy": [
       {
         "widget": "Streaming Services",
         "tile": "britbox"
       }
-    ]
+    ],
+    "category": "Streaming Services"
   },
   {
     "originalURL": "https://i.postimg.cc/pdxbQzJd/Robert-Downey-Jr.jpg",
-    "file": "images/pdxbQzJd-Robert-Downey-Jr.jpg",
+    "file": "images/Actors/pdxbQzJd-Robert-Downey-Jr.jpg",
     "bytes": 60743,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Robert Downey Jr."
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/pdxbQzY1/Margot-Robbie.jpg",
-    "file": "images/pdxbQzY1-Margot-Robbie.jpg",
+    "file": "images/Actors/pdxbQzY1-Margot-Robbie.jpg",
     "bytes": 53555,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Margot Robbie"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/prgLYCZg/Eberhofer-Krimis.jpg",
-    "file": "images/prgLYCZg-Eberhofer-Krimis.jpg",
+    "file": "images/Collections/prgLYCZg-Eberhofer-Krimis.jpg",
     "bytes": 300982,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Eberhoferkrimis"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/q70Vcyxg/Robin-Williams.jpg",
-    "file": "images/q70Vcyxg-Robin-Williams.jpg",
+    "file": "images/Actors/q70Vcyxg-Robin-Williams.jpg",
     "bytes": 68649,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Robin Williams"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/qB2H2Z7f/KDrama.png",
-    "file": "images/qB2H2Z7f-KDrama.png",
+    "file": "images/Genres/qB2H2Z7f-KDrama.png",
     "bytes": 1227066,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "KDrama"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/qBKhHQDz/80s.png",
-    "file": "images/qBKhHQDz-80s.png",
+    "file": "images/Decades/qBKhHQDz-80s.png",
     "bytes": 2105657,
     "usedBy": [
       {
         "widget": "Decades",
         "tile": "80s Movies"
       }
-    ]
+    ],
+    "category": "Decades"
   },
   {
     "originalURL": "https://i.postimg.cc/qRTFHT5p/New-York-Times-Best--100_Best_Movies_of_the_21st_CenturyMovies.png",
-    "file": "images/qRTFHT5p-New-York-Times-Best--100_Best_Movies_of_the_21st_CenturyMovies.png",
+    "file": "images/Lists/qRTFHT5p-New-York-Times-Best--100_Best_Movies_of_the_21st_CenturyMovies.png",
     "bytes": 865935,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Top 100 of the 21st Century"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/rF9Rmj6P/Animation.png",
-    "file": "images/rF9Rmj6P-Animation.png",
+    "file": "images/Genres/rF9Rmj6P-Animation.png",
     "bytes": 959252,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Animation"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/rw52tQWZ/Jim-Carrey.jpg",
-    "file": "images/rw52tQWZ-Jim-Carrey.jpg",
+    "file": "images/Actors/rw52tQWZ-Jim-Carrey.jpg",
     "bytes": 51895,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jim Carrey"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/rwGwxSt3/Hannibal-Lecter.jpg",
-    "file": "images/rwGwxSt3-Hannibal-Lecter.jpg",
+    "file": "images/Collections/rwGwxSt3-Hannibal-Lecter.jpg",
     "bytes": 396447,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Hannibal Lecter"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/rwq2x5J6/Denis-Villeneuve.jpg",
-    "file": "images/rwq2x5J6-Denis-Villeneuve.jpg",
+    "file": "images/Directors/rwq2x5J6-Denis-Villeneuve.jpg",
     "bytes": 37006,
     "usedBy": [
       {
         "widget": "Directors",
         "tile": "Denis Villeneuve"
       }
-    ]
+    ],
+    "category": "Directors"
   },
   {
     "originalURL": "https://i.postimg.cc/s2MMTRM8/War.png",
-    "file": "images/s2MMTRM8-War.png",
+    "file": "images/Genres/s2MMTRM8-War.png",
     "bytes": 504720,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "War"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/s2ydP74B/Samuel-L-Jackson.jpg",
-    "file": "images/s2ydP74B-Samuel-L-Jackson.jpg",
+    "file": "images/Actors/s2ydP74B-Samuel-L-Jackson.jpg",
     "bytes": 76199,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Samuel L. Jackson"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/sD4SsLLj/latest-movies.png",
-    "file": "images/sD4SsLLj-latest-movies.png",
+    "file": "images/Discover/sD4SsLLj-latest-movies.png",
     "bytes": 1673438,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Latest Movies"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/sg5CZwSJ/Jason-Statham.jpg",
-    "file": "images/sg5CZwSJ-Jason-Statham.jpg",
+    "file": "images/Actors/sg5CZwSJ-Jason-Statham.jpg",
     "bytes": 47689,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jason Statham"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/t4S1dg4K/Thriller.png",
-    "file": "images/t4S1dg4K-Thriller.png",
+    "file": "images/Genres/t4S1dg4K-Thriller.png",
     "bytes": 669492,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Thriller"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/tJ1gxwhd/DC-Universe.jpg",
-    "file": "images/tJ1gxwhd-DC-Universe.jpg",
+    "file": "images/Collections/tJ1gxwhd-DC-Universe.jpg",
     "bytes": 313985,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "DC Extended Universe"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/tR34qCP1/Bild.png",
-    "file": "images/tR34qCP1-Bild.png",
+    "file": "images/Studios/tR34qCP1-Bild.png",
     "bytes": 2132404,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Studio Ghibli"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/tR34qCP6/disney.png",
-    "file": "images/tR34qCP6-disney.png",
+    "file": "images/Studios/tR34qCP6-disney.png",
     "bytes": 1315266,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Walt Disney Animation Studio"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/vBGNrVdK/American-Pie2.jpg",
-    "file": "images/vBGNrVdK-American-Pie2.jpg",
+    "file": "images/Collections/vBGNrVdK-American-Pie2.jpg",
     "bytes": 374708,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "American Pie"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/vBsKwsSK/Letterboxd-Top-500.png",
-    "file": "images/vBsKwsSK-Letterboxd-Top-500.png",
+    "file": "images/Lists/vBsKwsSK-Letterboxd-Top-500.png",
     "bytes": 927789,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Letterboxd's Top 500"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/vH9k7TLG/watchlist.png",
-    "file": "images/vH9k7TLG-watchlist.png",
+    "file": "images/Discover/vH9k7TLG-watchlist.png",
     "bytes": 2062044,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Watchlist"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/wBVKwMwJ/Tom-Holland.jpg",
-    "file": "images/wBVKwMwJ-Tom-Holland.jpg",
+    "file": "images/Actors/wBVKwMwJ-Tom-Holland.jpg",
     "bytes": 62279,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Tom Holland"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/wBhmvbWb/venice.png",
-    "file": "images/wBhmvbWb-venice.png",
+    "file": "images/Awards/wBhmvbWb-venice.png",
     "bytes": 1519251,
     "usedBy": [
       {
         "widget": "Awards",
         "tile": "Venice Film Festival Awards"
       }
-    ]
+    ],
+    "category": "Awards"
   },
   {
     "originalURL": "https://i.postimg.cc/wMNB6YWz/live-events.png",
-    "file": "images/wMNB6YWz-live-events.png",
+    "file": "images/Discover/wMNB6YWz-live-events.png",
     "bytes": 1089157,
     "usedBy": [
       {
         "widget": "Discover",
         "tile": "Live Sports"
       }
-    ]
+    ],
+    "category": "Discover"
   },
   {
     "originalURL": "https://i.postimg.cc/wTCdvStB/Anne-Hathaway.jpg",
-    "file": "images/wTCdvStB-Anne-Hathaway.jpg",
+    "file": "images/Actors/wTCdvStB-Anne-Hathaway.jpg",
     "bytes": 43955,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Anne Hathaway"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/wjDYs0Jb/Jennifer-Lawrence.jpg",
-    "file": "images/wjDYs0Jb-Jennifer-Lawrence.jpg",
+    "file": "images/Actors/wjDYs0Jb-Jennifer-Lawrence.jpg",
     "bytes": 47572,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jennifer Lawrence"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/xT9TcDyv/searchlight.png",
-    "file": "images/xT9TcDyv-searchlight.png",
+    "file": "images/Studios/xT9TcDyv-searchlight.png",
     "bytes": 568802,
     "usedBy": [
       {
         "widget": "Studios",
         "tile": "Searchlight Pictures"
       }
-    ]
+    ],
+    "category": "Studios"
   },
   {
     "originalURL": "https://i.postimg.cc/xTPNC5rZ/Anime.png",
-    "file": "images/xTPNC5rZ-Anime.png",
+    "file": "images/Genres/xTPNC5rZ-Anime.png",
     "bytes": 1114693,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Anime"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/xTwSCWkv/Denzel-Washington.jpg",
-    "file": "images/xTwSCWkv-Denzel-Washington.jpg",
+    "file": "images/Actors/xTwSCWkv-Denzel-Washington.jpg",
     "bytes": 46578,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Denzel Washington"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/xdYDGM3r/Meryl-Streep.jpg",
-    "file": "images/xdYDGM3r-Meryl-Streep.jpg",
+    "file": "images/Actors/xdYDGM3r-Meryl-Streep.jpg",
     "bytes": 36027,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Meryl Streep"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/y8Fpc8wH/The-Hunger-Games.jpg",
-    "file": "images/y8Fpc8wH-The-Hunger-Games.jpg",
+    "file": "images/Collections/y8Fpc8wH-The-Hunger-Games.jpg",
     "bytes": 300335,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "The Hunger Games"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/yNB4hcyd/Ryan-Reynolds.jpg",
-    "file": "images/yNB4hcyd-Ryan-Reynolds.jpg",
+    "file": "images/Actors/yNB4hcyd-Ryan-Reynolds.jpg",
     "bytes": 52655,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Ryan Reynolds"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/zBs5HBp5/Movies-Everyone-Should-Watch-Once-in-Their-Lifetime.png",
-    "file": "images/zBs5HBp5-Movies-Everyone-Should-Watch-Once-in-Their-Lifetime.png",
+    "file": "images/Lists/zBs5HBp5-Movies-Everyone-Should-Watch-Once-in-Their-Lifetime.png",
     "bytes": 903228,
     "usedBy": [
       {
         "widget": "Lists",
         "tile": "Movies Everyone Should Watch"
       }
-    ]
+    ],
+    "category": "Lists"
   },
   {
     "originalURL": "https://i.postimg.cc/zD9hkFVD/Scream.png",
-    "file": "images/zD9hkFVD-Scream.png",
+    "file": "images/Collections/zD9hkFVD-Scream.png",
     "bytes": 1270982,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Scream"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/zGTYR0Wt/Jennifer-Aniston.jpg",
-    "file": "images/zGTYR0Wt-Jennifer-Aniston.jpg",
+    "file": "images/Actors/zGTYR0Wt-Jennifer-Aniston.jpg",
     "bytes": 84323,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Jennifer Aniston"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/zGXbRh8V/Family.png",
-    "file": "images/zGXbRh8V-Family.png",
+    "file": "images/Genres/zGXbRh8V-Family.png",
     "bytes": 767569,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Family"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/zXkHB7Z5/Austria.png",
-    "file": "images/zXkHB7Z5-Austria.png",
+    "file": "images/Genres/zXkHB7Z5-Austria.png",
     "bytes": 951263,
     "usedBy": [
       {
         "widget": "Genres",
         "tile": "Austria"
       }
-    ]
+    ],
+    "category": "Genres"
   },
   {
     "originalURL": "https://i.postimg.cc/zXs1B9Lg/Christian-Bale.jpg",
-    "file": "images/zXs1B9Lg-Christian-Bale.jpg",
+    "file": "images/Actors/zXs1B9Lg-Christian-Bale.jpg",
     "bytes": 59663,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Christian Bale"
       }
-    ]
+    ],
+    "category": "Actors"
   },
   {
     "originalURL": "https://i.postimg.cc/zf8tj1rG/Ghostbuster2.jpg",
-    "file": "images/zf8tj1rG-Ghostbuster2.jpg",
+    "file": "images/Collections/zf8tj1rG-Ghostbuster2.jpg",
     "bytes": 253896,
     "usedBy": [
       {
         "widget": "Collections",
         "tile": "Ghostbusters"
       }
-    ]
+    ],
+    "category": "Collections"
   },
   {
     "originalURL": "https://i.postimg.cc/zfjmxvxv/Timothee-Chalamet.jpg",
-    "file": "images/zfjmxvxv-Timothee-Chalamet.jpg",
+    "file": "images/Actors/zfjmxvxv-Timothee-Chalamet.jpg",
     "bytes": 51525,
     "usedBy": [
       {
         "widget": "Actors",
         "tile": "Timothée Chalamet"
       }
-    ]
+    ],
+    "category": "Actors"
   }
 ]
